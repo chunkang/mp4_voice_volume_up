@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+#
+# Author: Chun Kang <kurapa@kurapa.com>
+#
 set -euo pipefail
 
 APP_DIR="$HOME/.mp4_voice_volume_up"
